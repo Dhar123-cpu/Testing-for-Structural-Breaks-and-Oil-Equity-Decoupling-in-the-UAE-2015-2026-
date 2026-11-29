@@ -22,11 +22,3 @@ This repository contains the Google Colab / Jupyter notebook for my empirical re
 
 ---
 
-## How to Run It Yourself
-
-You can open `Decoupling_UAEmarkets_Brent.ipynb` directly in **Google Colab** or run it locally:
-
-1. **Clone the repo:**
-   ```bash
-   git clone [https://github.com/yourusername/uae-brent-decoupling.git](https://github.com/yourusername/uae-brent-decoupling.git)
-   cd uae-brent-decoupling
