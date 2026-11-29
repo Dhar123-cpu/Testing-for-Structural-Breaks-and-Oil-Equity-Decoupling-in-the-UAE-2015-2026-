@@ -11,7 +11,7 @@ Growing up here, everyone always assumes that whenever oil prices tank or spike,
 ## Run It Directly in Your Browser
 
 You don't need to install anything locally—just click the badge above or open the notebook directly via this link:
-- **Google Colab Notebook:** [Decoupling_UAEmarkets_Brent.ipynb](https://colab.research.google.com/drive/15Eet3rYCYjuL9Crxd9CzDyMJNhJjQC20?usp=sharing)
+- **Google Colab Notebook:** [Decoupling_UAEmarkets_Brent.ipynb](https://colab.research.google.com/drive/15Eet3rYCYjuL9Crxd9CzDyMJNhJjQC20?usp=sharing)[cite: 2]
 
 Once it opens, hit **Runtime → Run all**. Colab already has `yfinance`, `pandas`, `numpy`, and `matplotlib` preinstalled, and the notebook installs `ruptures` automatically in the break-test cell.
 
@@ -41,9 +41,15 @@ Here is what the code runs step-by-step:
 
 ---
 
-## Shoutouts & Acknowledgments
+## Acknowledgments & Academic Shoutouts
 
-Huge thanks to **Prof. Pierre Perron** (Boston University) for kindly replying to my email and recommending the Bai-Perron structural break framework for testing multiple breaks in this dataset, as well as the other econometrics professors who gave me feedback along the way!
+I am deeply grateful to the academic correspondents who generously responded to my emails and provided invaluable guidance on time-series econometrics:
+
+* **Prof. Dr. Rudi Zagst (TU Munich):** For introducing me to financial risk modeling and regime-switching dynamics[cite: 1].
+* **Prof. Pierre Perron (Boston University):** For clarifying the algorithmic implementation, trimming parameters, and personally recommending the Bai-Perron structural break test framework[cite: 1].
+* **Prof. Yicong Lin (VU Amsterdam):** For advice on robust HAC standard errors and cointegration testing[cite: 1].
+* **Prof. Luc Bauwens (UCLouvain):** For structural insights on multivariate GARCH architectures[cite: 1].
+* **Prof. Atsushi Inoue (Vanderbilt University):** For guidance on bootstrap inference in non-stationary time series[cite: 1].
 
 ---
 
